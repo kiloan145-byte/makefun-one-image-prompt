@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/kiloan145-byte/makefun-one-image-prompt/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 [![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/kiloan145-byte/makefun-one-image-prompt/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 
-A reusable image-generation prompt that works for many subjects.
+A reusable image-generation prompt that works for many subjects: a 35mm
+snapshot at eye level in low daylight against a plain background, forcing
+one small scuff catching light as its single concrete visual detail.
 
 ## Run it
 
