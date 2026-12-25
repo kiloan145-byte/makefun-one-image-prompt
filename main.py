@@ -2,19 +2,19 @@
 
 Writes a two-line text to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 /output/entry.txt: a reusable image-generation prompt of at most 140
-characters (139 used), then the one concrete visual detail it forces. The detail is
-a second character caught leaving the frame, which gives any subject
-scale and proves the picture was not staged. Standard library only.
+characters (132 used), then the one concrete visual detail it forces. The
+detail is the photographer's shadow reaching toward the subject but
+stopping short: a human relationship and a contradiction in one frame,
+reusable for any subject. Standard library only.
 """
 
 import os
 
 PROMPT = (
-    "[subject], unposed phone photo at arm's length, window light, "
-    "lived-in background, someone's blurred fingertips just leaving "
-    "the right edge"
+    "[subject], late window light through dust, the photographer's "
+    "shadow reaching toward it across worn floorboards, stopping just short"
 )
-DETAIL = "blurred fingertips just leaving the right edge"
+DETAIL = "shadow reaching toward it across worn floorboards, stopping just short"
 ENTRY = PROMPT + "\n" + DETAIL
 
 
